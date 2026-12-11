@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">FloraHome</string>
+    <string name="widget_list_name">FloraHome: План ухода</string>
+    <string name="widget_counter_name">FloraHome: К поливу сегодня</string>
+    <string name="widget_list_desc">Список растений к уходу с отметкой выполнения с рабочего стола</string>
+    <string name="widget_counter_desc">Счётчик полива на сегодня и быстрый переход в комнату</string>
+</resources>

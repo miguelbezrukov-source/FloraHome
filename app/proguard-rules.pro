@@ -1,0 +1,2 @@
+-keep class com.florahome.app.data.backup.** { *; }
+-keep class com.florahome.app.data.model.** { *; }
